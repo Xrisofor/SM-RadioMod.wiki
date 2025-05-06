@@ -1,4 +1,3 @@
-## How to Use Custom Radio
 You can **modify the main mod** or create your **own addon mod** to add custom music. Below are both methods:
 
 ### Option 1: Editing the Main Mod (Not Recommended)
