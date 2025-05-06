@@ -1,6 +1,6 @@
 ## How to use
 * Edit `sm_core_config.json` in the root directory of the mod.
-* An example of how `sm_cae_config.json`` structure should look like:
+* An example of how `sm_cae_config.json` structure should look like:
 ```jsonc
 {
   // Make the names more unique to avoid name collisions with other mods
@@ -20,7 +20,7 @@
 ```
 
 * Edit the `custom_effects.json` in the mod's ``Effects`` folder.
-* An example of how `custom_effects.json`` structure should look like:
+* An example of how `custom_effects.json` structure should look like:
 ```jsonc
 [
     "evangelion.effectset", // Path to the effects file example `evangelion.effectset`
@@ -29,7 +29,7 @@
 ```
 
 * Create or edit any ``effectset`` file in the ``Database/EffectSets`` folder
-* An example of how `effectset`` structure should look like:
+* An example of how `effectset` structure should look like:
 ```jsonc
 {
    "Kamazz - I'm alive (RU)" : { // Effect Name
