@@ -54,6 +54,6 @@
          "Image": "Gui/Icons/phonk_playlist_one_radio.jpeg", // Cover of a track or album
          "Duration": 22 // Duration in minutes
       }
-   } */
+   }
 }
 ```
