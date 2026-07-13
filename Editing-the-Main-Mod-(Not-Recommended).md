@@ -1,5 +1,3 @@
-# Option 1: Editing the Main Mod (Not Recommended)
-
 Directly editing the main mod works, but **any mod update or reinstall may overwrite your changes.** Use this only for quick local testing - for anything you plan to share, use [Creating an Addon Mod](Creating-an-Addon-Mod) instead.
 
 > ⚠️ **Changed:** there is no longer an `Effects/custom_effects.json` list of effectset files to include. Custom Radio now loads three effectset files by fixed name, in this order:
